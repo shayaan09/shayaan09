@@ -3,37 +3,31 @@
 # Hey, I'm Shayaan! <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30" alt="waving hand" />
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=6C63FF&center=true&vCenter=true&random=false&width=650&lines=I+build+things+to+understand+them.;AI+%C3%97+security+%C3%97+systems.;Probably+debugging+something+weird..." alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=6C63FF&center=true&vCenter=true&random=false&width=650&lines=AI+%C3%97+security+%C3%97+systems.;Probably+debugging+something+weird..." alt="Typing SVG" />
 </a>
 
-<sub>Welcome to my little corner of the internet — pull up a chair, the build is almost done.</sub>
+<sub>Pull up a chair, the build is almost done.</sub>
 
 </div>
 
 <br />
 
-<img align="right" width="300" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" alt="Developer happily coding" />
-
 ### A little about me
 
-I'm **Shayaan Hassan**, a developer who likes opening the black box, poking around inside, and occasionally putting it back together correctly.
+I'm **Shayaan Hassan**, a developer who likes building things I find interesting.
 
 - 🔬 Google Research **exploreCSR Fellow**, with research experience in explainable AI
 - 🧠 Interested in software engineering, AI, cybersecurity, and systems
-- 🛠️ Happiest when building from scratch and learning how things work under the hood
-- 🐛 I treat mysterious bugs as extremely uncooperative puzzle games
 
-> `current_status: turning coffee into call graphs, simulations, and questionable side quests`
 
 <br clear="right" />
 
 ## What I'm building & learning
 
 ```text
-🌲 building   FireSim — a wildfire simulation in C++
+🌲 building   FireSim - a wildfire simulation in C++
 🧩 learning   low-level systems, networking, and modern C++
 🕸️ exploring  graph machine learning and directed link prediction
-🔐 studying   security research and static program analysis
 ```
 
 ## Projects from the workbench
@@ -55,7 +49,7 @@ I'm **Shayaan Hassan**, a developer who likes opening the black box, poking arou
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🎧 YouPy</h3>
+      <h3><a href="https://github.com/shayaan09/YouPy">🎧 YouPy</h3>
       <p>A playlist conversion and synchronization app with intelligent song matching.</p>
       <p><code>matching</code> <code>sync</code> <code>APIs</code></p>
       <p><sub>Tested by 30+ beta users, with 94% matching precision and an 87.2% transfer success rate.</sub></p>
@@ -72,7 +66,7 @@ I'm **Shayaan Hassan**, a developer who likes opening the black box, poking arou
       <h3><a href="https://github.com/shayaan09/ProtoPNet">🩻 Explainable AI Research</a></h3>
       <p>Prototype-based neural networks for interpretable medical imaging, using ProtoPNet across 1,000+ CT scans and 5,000 annotated regions.</p>
       <p><code>ProtoPNet</code> <code>PyTorch</code> <code>medical imaging</code> <code>SLURM</code></p>
-      <p><sub>Ran 20+ parallel experiments while exploring a simple question: can a model show us why it decided?</sub></p>
+      <p><sub>Ran 20+ parallel experiments while exploring a simple question: can a model show us why it gave us the result it did?</sub></p>
     </td>
   </tr>
 </table>
@@ -85,20 +79,6 @@ I'm **Shayaan Hassan**, a developer who likes opening the black box, poking arou
 
 <br />
 
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=shayaan09&show_icons=true&hide_border=true&bg_color=00000000&title_color=6C63FF&icon_color=6C63FF&text_color=777777&rank_icon=github" alt="Shayaan's GitHub statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shayaan09&layout=compact&hide_border=true&bg_color=00000000&title_color=6C63FF&text_color=777777&langs_count=6" alt="Shayaan's most-used public repository languages" />
-</div>
-
-<sub><div align="center">Stats reflect public GitHub activity and may take a moment to load.</div></sub>
-
-## Contributions, but make them slither
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shayaan09/shayaan09/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/shayaan09/shayaan09/output/github-contribution-grid-snake.svg" />
-  <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/shayaan09/shayaan09/output/github-contribution-grid-snake.svg" />
-</picture>
 
 ## Find me around the web
 
@@ -108,7 +88,7 @@ I'm **Shayaan Hassan**, a developer who likes opening the black box, poking arou
   </a>
 </div>
 
-<!-- Add verified links here when you want them visible:
+<!-- Add verified links here when wanting them visible:
 <a href="YOUR_LINKEDIN_URL"><img src="https://img.shields.io/badge/LinkedIn-connect-0A66C2?style=for-the-badge&logo=linkedin" /></a>
 <a href="mailto:YOUR_EMAIL"><img src="https://img.shields.io/badge/Email-say%20hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 -->
@@ -118,7 +98,5 @@ I'm **Shayaan Hassan**, a developer who likes opening the black box, poking arou
 <div align="center">
 
 **Thanks for stopping by!** May your builds be green and your bugs be reproducible. 🌱
-
-<img src="https://komarev.com/ghpvc/?username=shayaan09&label=visitors&color=6C63FF&style=flat" alt="Profile visitor counter" />
 
 </div>
