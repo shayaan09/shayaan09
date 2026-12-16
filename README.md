@@ -83,7 +83,7 @@ I'm **Shayaan Hassan**, a developer who likes building things I find interesting
 ## Find me around the web
 
 <div align="center">
-  <a href="https://github.com/shayaan09">
+  <a href="https://shayaan09.github.io">
     <img src="https://img.shields.io/badge/GitHub-come%20say%20hi-181717?style=for-the-badge&logo=github" alt="GitHub profile" />
   </a>
 </div>
