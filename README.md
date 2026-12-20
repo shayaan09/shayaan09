@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hey, I'm Shayaan! <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30" alt="waving hand" />
+# Hello! <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30" alt="waving hand" />
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=6C63FF&center=true&vCenter=true&random=false&width=650&lines=AI+%C3%97+security+%C3%97+systems.;Probably+debugging+something+weird..." alt="Typing SVG" />
@@ -14,10 +14,10 @@
 
 ### A little about me
 
-I'm **Shayaan Hassan**, a developer who likes building things I find interesting.
+I'm **Shayaan Hassan**, a developer who likes building things he finds fun or useful.
 
 - 🔬 Google Research **exploreCSR Fellow**, with research experience in explainable AI
-- 🧠 Interested in software engineering, AI, cybersecurity, and systems
+- 🧠 Interested in software engineering, AI, and cybersecurity
 
 
 <br clear="right" />
@@ -56,7 +56,7 @@ I'm **Shayaan Hassan**, a developer who likes building things I find interesting
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/shayaan09/FireSim">🔥 FireSim</a></h3>
-      <p>A C++ wildfire simulation — part project, part excuse to go deeper into simulation systems and software architecture.</p>
+      <p>A C++ wildfire simulation using vancouver's forest fire history data.</p>
       <p><code>C++</code> <code>simulation</code> <code>systems</code></p>
       <p><sub>Currently under construction. Hard hats encouraged.</sub></p>
     </td>
